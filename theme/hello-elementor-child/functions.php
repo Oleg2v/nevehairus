@@ -100,6 +100,7 @@
  *         are content and builder changes (scripts/build_v4.py), deployed with the pages.
  * 1.7.1: (client 26.11, round 2) content only: «פיגור שכלי» → «מוגבלות שכלית התפתחותית», «מוסד» → «מעון», two article titles,
  *         «סנטוריום» / «אבחנה כפולה» / «גלריית מוצרים» from the menu to the footer, two articles to drafts.
+ * 1.7.2: (client 29.11) content only: the «אודות» sub-menu into the footer; «סנטוריום» renamed «בית חם לחיים» (slug kept).
  * Verified against Hello Elementor 3.5.2 and Elementor 4.4.0 (16.11.2026).
  *
  * @package hello-elementor-child

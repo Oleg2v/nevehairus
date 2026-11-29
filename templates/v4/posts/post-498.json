@@ -49,7 +49,7 @@
    "content/v4/posts/post-973.json",
    "content/v4/posts/post-997.json"
   ],
-  "inputs_sha256": "a282023dbf77224f562c57846344f0d09a93a1081953d97d9fd1101ca353f328",
+  "inputs_sha256": "1dfaa9b4bab403d46ac8dc5a8d34d43e410318070220edb22c9e545aa8d85a4b",
   "widgets": [
    "heading",
    "image",
@@ -657,7 +657,7 @@
          "id": "655795e",
          "elType": "widget",
          "settings": {
-          "editor": "<p>לקריאת הספר לחץ כאן – <a href=\"@media:live-499\">פנאי מרחב של חירות</a></p><p><strong>קרא עוד:</strong> <a href=\"@home:/מעון-ראשי-בית-לחיים/סנטוריום/\">סנטוריום</a></p>",
+          "editor": "<p>לקריאת הספר לחץ כאן – <a href=\"@media:live-499\">פנאי מרחב של חירות</a></p><p><strong>קרא עוד:</strong> <a href=\"@home:/מעון-ראשי-בית-לחיים/סנטוריום/\">בית חם לחיים</a></p>",
           "_css_classes": "nh-page__text nh-full",
           "text_color": "#1F2421",
           "link_color": "#4A2D84",
@@ -676,7 +676,7 @@
          "id": "e92668b",
          "elType": "widget",
          "settings": {
-          "editor": "<p>אפשר לקרוא את הספר: <a href=\"@media:live-499\">פנאי מרחב של חירות</a></p><p><strong>לקריאה נוספת:</strong> <a href=\"@home:/מעון-ראשי-בית-לחיים/סנטוריום/\">סנטוריום</a></p>",
+          "editor": "<p>אפשר לקרוא את הספר: <a href=\"@media:live-499\">פנאי מרחב של חירות</a></p><p><strong>לקריאה נוספת:</strong> <a href=\"@home:/מעון-ראשי-בית-לחיים/סנטוריום/\">בית חם לחיים</a></p>",
           "_css_classes": "nh-page__text nh-plain",
           "text_color": "#1F2421",
           "link_color": "#4A2D84",

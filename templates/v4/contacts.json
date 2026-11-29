@@ -48,7 +48,7 @@
    "content/v4/posts/post-973.json",
    "content/v4/posts/post-997.json"
   ],
-  "inputs_sha256": "a282023dbf77224f562c57846344f0d09a93a1081953d97d9fd1101ca353f328",
+  "inputs_sha256": "1dfaa9b4bab403d46ac8dc5a8d34d43e410318070220edb22c9e545aa8d85a4b",
   "widgets": [
    "heading",
    "icon",
@@ -772,7 +772,7 @@
          "id": "a90d7b7",
          "elType": "widget",
          "settings": {
-          "editor": "<p><a href=\"https://www.facebook.com/neveirus/\">נווה האירוס בפייסבוק</a></p><p><a href=\"@home:/מעון-ראשי-בית-לחיים/סנטוריום/\">סנטוריום</a></p><p><a href=\"@home:/מעון-ראשי-בית-לחיים/אבחנה-כפולה/\">אבחנה כפולה</a></p><p><a href=\"@home:/מעון-ראשי-בית-לחיים/גלריית-מוצרים-למכירה/\">גלריית מוצרים</a></p><p><a href=\"@home:/שאלות-ותשובות-נפוצות/\">שאלות ותשובות נפוצות</a></p><p><a href=\"@home:/מפת-אתר/\">מפת אתר</a></p>",
+          "editor": "<p><a href=\"https://www.facebook.com/neveirus/\">נווה האירוס בפייסבוק</a></p><p><a href=\"@home:/מעון-ראשי-בית-לחיים/סנטוריום/\">בית חם לחיים</a></p><p><a href=\"@home:/מעון-ראשי-בית-לחיים/אבחנה-כפולה/\">אבחנה כפולה</a></p><p><a href=\"@home:/מעון-ראשי-בית-לחיים/גלריית-מוצרים-למכירה/\">גלריית מוצרים</a></p><p><a href=\"@home:/חדשות-ועדכונים/\">חדשות ועדכונים</a></p><p><a href=\"@home:/תודות-והמלצות/\">המלצות</a></p><p><a href=\"@home:/category/ספרים-ומאמרים/\">מאמרים וכתבות</a></p><p><a href=\"@home:/שאלות-ותשובות-נפוצות/\">שאלות ותשובות נפוצות</a></p><p><a href=\"@home:/מפת-אתר/\">מפת אתר</a></p>",
           "text_color": "#FFFFFF",
           "link_color": "#FFFFFF",
           "link_hover_color": "#FFFFFF",

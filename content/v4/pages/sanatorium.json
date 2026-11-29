@@ -1,16 +1,16 @@
 {
  "key": "sanatorium",
  "order": 11,
- "title": "סנטוריום",
+ "title": "בית חם לחיים",
  "slug": "סנטוריום",
  "parent": "main-home",
  "source": "live page, read 23.11.2026 (content/pages/main-home-sanatorium.md, snapshot 15.11.2026: not modified since)",
- "notes": "The live page in its order: H1, the opening, the part with its heading and the garden photo (live media 238), the part «מהי אבחנה כפולה» (an H3 on live), «קרא עוד». Old links: the dual diagnosis page at its live path under מעון ראשי; the post on housing at its live slug (moved in batch 3).",
+ "notes": "The live page in its order: H1, the opening, the part with its heading and the garden photo (live media 238), the part «מהי אבחנה כפולה» (an H3 on live), «קרא עוד». Old links: the dual diagnosis page at its live path under מעון ראשי; the post on housing at its live slug (moved in batch 3). 29.11 (client): the page is called «בית חם לחיים» (title, H1, links); the slug «סנטוריום» stays. The text keeps the historical name «סנטוריום נס ציונה».",
  "h1": "h1",
  "blocks": {
   "h1": {
    "kind": "text",
-   "full": "סנטוריום",
+   "full": "בית חם לחיים",
    "plain": null,
    "no_plain": "a name"
   },

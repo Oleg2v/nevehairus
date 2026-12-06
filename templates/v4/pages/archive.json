@@ -51,7 +51,7 @@
    "content/v4/posts/post-973.json",
    "content/v4/posts/post-997.json"
   ],
-  "inputs_sha256": "42f1e649dc347ef4f77ed796159a932c2c0d8245bfcb6777bc1b39a1ebac5219",
+  "inputs_sha256": "f8412591cc52db5fec7d38d31a7a3d65d2e3cfc6da7edaedd1edbccce63641ac",
   "widgets": [
    "archive-posts",
    "theme-archive-title"

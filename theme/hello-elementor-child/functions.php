@@ -100,6 +100,7 @@
  *         are content and builder changes (scripts/build_v4.py), deployed with the pages.
  * 1.7.1: (client 26.11, round 2) content only: «פיגור שכלי» → «מוגבלות שכלית התפתחותית», «מוסד» → «מעון», two article titles,
  *         «סנטוריום» / «אבחנה כפולה» / «גלריית מוצרים» from the menu to the footer, two articles to drafts.
+ * 1.7.3: (client 06.12) pages have the excerpt field: where it is set, Hello prints it as the meta description (no SEO plugin).
  * 1.7.2: (client 29.11) content only: the «אודות» sub-menu into the footer; «סנטוריום» renamed «בית חם לחיים» (slug kept).
  * Verified against Hello Elementor 3.5.2 and Elementor 4.4.0 (16.11.2026).
  *
@@ -146,6 +147,7 @@ add_action( 'template_redirect', 'nh_child_no_author_archives', 1 );
 add_action( 'template_redirect', 'nh_child_no_empty_category', 2 );
 add_action( 'elementor_pro/forms/validation', 'nh_child_form_guard', 1, 2 );   // 1.6.0: the invisible guard of every form, before Pro's own checks
 add_action( 'rest_api_init', 'nh_child_form_token_route' );
+add_action( 'init', 'nh_child_page_excerpts' );
 
 /**
  * `hello_elementor_page_title`: no Hello title on a page built with Elementor (its cover is the page's H1).
@@ -877,4 +879,12 @@ function nh_child_form_guard( $record, $ajax_handler ) {
 			)
 		);
 	}
+}
+
+/**
+ * `init` (1.7.3): pages get the excerpt field; Hello Elementor prints a set excerpt as the page's `<meta name="description">`
+ * (06.12: «מערך דיור בקהילה» and its autism page).
+ */
+function nh_child_page_excerpts() {
+	add_post_type_support( 'page', 'excerpt' );
 }

@@ -100,6 +100,9 @@
  *         are content and builder changes (scripts/build_v4.py), deployed with the pages.
  * 1.7.1: (client 26.11, round 2) content only: «פיגור שכלי» → «מוגבלות שכלית התפתחותית», «מוסד» → «מעון», two article titles,
  *         «סנטוריום» / «אבחנה כפולה» / «גלריית מוצרים» from the menu to the footer, two articles to drafts.
+ * 1.7.4: (06.12, speed only, nothing on the page changes) fewer render-blocking requests: style.css, fonts.css and
+ *         Elementor's per-page CSS printed inline, Hello's unused header-footer.css off, jQuery at the end of the page;
+ *         every other stylesheet of this site's own files (Elementor's, the theme's v4.css) printed inline too; both font subsets preloaded; the hero photo as WebP where a copy exists (the same picture, smaller).
  * 1.7.3: (client 06.12) pages have the excerpt field: where it is set, Hello prints it as the meta description (no SEO plugin).
  * 1.7.2: (client 29.11) content only: the «אודות» sub-menu into the footer; «סנטוריום» renamed «בית חם לחיים» (slug kept).
  * Verified against Hello Elementor 3.5.2 and Elementor 4.4.0 (16.11.2026).
@@ -148,6 +151,10 @@ add_action( 'template_redirect', 'nh_child_no_empty_category', 2 );
 add_action( 'elementor_pro/forms/validation', 'nh_child_form_guard', 1, 2 );   // 1.6.0: the invisible guard of every form, before Pro's own checks
 add_action( 'rest_api_init', 'nh_child_form_token_route' );
 add_action( 'init', 'nh_child_page_excerpts' );
+add_action( 'wp_enqueue_scripts', 'nh_child_speed', 100 );
+add_filter( 'pre_option_elementor_css_print_method', 'nh_child_css_print_method' );
+add_filter( 'style_loader_tag', 'nh_child_inline_stylesheet', 10, 4 );
+add_action( 'wp_head', 'nh_child_hero_preload', 3 );
 
 /**
  * `hello_elementor_page_title`: no Hello title on a page built with Elementor (its cover is the page's H1).
@@ -245,7 +252,24 @@ function nh_child_main_depth( $step ) {
  */
 function nh_child_styles() {
 	$deps = wp_style_is( 'elementor-frontend', 'registered' ) ? array( 'elementor-frontend' ) : array();
-	wp_enqueue_style( 'nh-child', get_stylesheet_uri(), $deps, (string) wp_get_theme()->get( 'Version' ) );
+	// 1.7.4 (speed): printed inline, in the same place (after Elementor's frontend CSS): one render-blocking request fewer
+	wp_register_style( 'nh-child', false, $deps, (string) wp_get_theme()->get( 'Version' ) );
+	wp_enqueue_style( 'nh-child' );
+	wp_add_inline_style( 'nh-child', nh_child_css_file( get_stylesheet_directory() . '/style.css' ) );
+}
+
+/**
+ * 1.7.4: a CSS file of the theme as text to print inline: comments and blank runs out; relative `../fonts/` URLs made
+ * absolute (they were relative to assets/css/). Read once per request.
+ *
+ * @param string $path Absolute path of the file.
+ * @return string
+ */
+function nh_child_css_file( $path ) {
+	$css = is_readable( $path ) ? (string) file_get_contents( $path ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local theme file
+	$css = preg_replace( '~/\*.*?\*/~s', '', $css );
+	$css = preg_replace( '/\s*\n\s*/', "\n", trim( (string) $css ) );
+	return str_replace( 'url("../fonts/', 'url("' . get_stylesheet_directory_uri() . '/assets/fonts/', (string) $css );
 }
 
 /**
@@ -286,7 +310,10 @@ function nh_child_v4_assets() {
 	$ver = nh_child_version();
 	$dir = get_stylesheet_directory_uri();
 	if ( ! wp_style_is( 'nh-tokens', 'enqueued' ) ) {
-		wp_enqueue_style( 'nh-child-fonts', $dir . '/assets/css/fonts.css', array(), $ver );
+		// 1.7.4: inline (the two @font-face rules, ~0.6 KB): one render-blocking request fewer; the handle stays for the preload
+		wp_register_style( 'nh-child-fonts', false, array(), $ver );
+		wp_enqueue_style( 'nh-child-fonts' );
+		wp_add_inline_style( 'nh-child-fonts', nh_child_css_file( get_stylesheet_directory() . '/assets/css/fonts.css' ) );
 	}
 	$deps = array( 'nh-child' );
 	if ( wp_style_is( 'elementor-frontend', 'registered' ) ) {
@@ -315,6 +342,8 @@ function nh_child_v4_head() {
 	if ( wp_style_is( 'nh-child-fonts', 'enqueued' ) ) {
 		// No ?ver: the URL must equal the one fonts.css resolves to, or the font is downloaded twice.
 		echo '<link rel="preload" href="' . esc_url( get_stylesheet_directory_uri() . '/assets/fonts/assistant-core-var.woff2' ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+		// 1.7.4: the Latin subset too (11 KB): the header's phone, e-mails and the cookie banner's «YouTube» use it on the first screen
+		echo '<link rel="preload" href="' . esc_url( get_stylesheet_directory_uri() . '/assets/fonts/assistant-latin-var.woff2' ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	}
 	wp_print_inline_script_tag(
 		nh_child_prepaint_js(),
@@ -682,6 +711,21 @@ function nh_child_hero_sizes( $attr, $attachment ) {
 	}
 	$ratio         = rtrim( rtrim( number_format( $w / $h, 4, '.', '' ), '0' ), '.' );
 	$attr['sizes'] = sprintf( '(max-aspect-ratio: %1$d/%2$d) calc(100vh * %3$s), 100vw', $w, $h, $ratio );
+	// 1.7.4 (speed): where a WebP copy sits next to a JPEG of the hero (made once on the server, quality 80: the same
+	// picture, ~40% smaller), the page asks for the WebP; a size without its copy keeps its JPEG
+	$up = wp_get_upload_dir();
+	$to_webp = static function ( $url ) use ( $up ) {
+		$path = str_replace( $up['baseurl'], $up['basedir'], (string) $url );
+		$webp = preg_replace( '/\.jpe?g$/i', '.webp', $path );
+		return ( $webp !== $path && is_readable( $webp ) ) ? preg_replace( '/\.jpe?g$/i', '.webp', (string) $url ) : $url;
+	};
+	if ( ! empty( $attr['src'] ) ) {
+		$attr['src'] = $to_webp( $attr['src'] );
+	}
+	$attr['srcset'] = implode( ', ', array_map( static function ( $c ) use ( $to_webp ) {
+		$parts = preg_split( '/\s+/', trim( $c ), 2 );
+		return $to_webp( $parts[0] ) . ( isset( $parts[1] ) ? ' ' . $parts[1] : '' );
+	}, explode( ',', (string) $attr['srcset'] ) ) );
 	return $attr;
 }
 
@@ -887,4 +931,116 @@ function nh_child_form_guard( $record, $ajax_handler ) {
  */
 function nh_child_page_excerpts() {
 	add_post_type_support( 'page', 'excerpt' );
+}
+
+/**
+ * `wp_enqueue_scripts` @100 (1.7.4, speed): on the front end only —
+ * - Hello's header-footer.css is not loaded: the site's header and footer are Elementor Theme Builder templates, Hello's own
+ *   header/footer markup (the only thing that file styles) is never printed;
+ * - jQuery and jQuery Migrate move to the end of the page (WordPress prints them in <head>, where they block the first
+ *   paint). Nothing in <head> or in the page's HTML uses jQuery inline: Elementor's and the theme's scripts run from the
+ *   footer, after it.
+ */
+function nh_child_speed() {
+	if ( is_admin() || nh_child_is_elementor_preview() ) {
+		return;
+	}
+	wp_dequeue_style( 'hello-elementor-header-footer' );
+	$scripts = wp_scripts();
+	foreach ( array( 'jquery', 'jquery-core', 'jquery-migrate' ) as $handle ) {
+		if ( isset( $scripts->registered[ $handle ] ) ) {
+			$scripts->add_data( $handle, 'group', 1 );
+		}
+	}
+}
+
+/**
+ * `pre_option_elementor_css_print_method` (1.7.4, speed): Elementor prints each page's own CSS (the Kit, the page, the
+ * header and footer templates) inside the page instead of as separate files, so the first paint waits for fewer
+ * requests. Not in the admin, where the Elementor settings page shows the stored value.
+ *
+ * @param mixed $pre The value short-circuiting get_option() (false = none).
+ * @return mixed
+ */
+function nh_child_css_print_method( $pre ) {
+	return is_admin() ? $pre : 'internal';
+}
+
+/**
+ * `style_loader_tag` (1.7.4, speed): a stylesheet served from this site (Elementor's, Elementor Pro's, the theme's) is printed as
+ * a <style> with the file's text instead of a <link>: the server speaks HTTP/1.1, and each render-blocking file costed a round
+ * trip before the first paint. Same order, same media; relative url() made absolute. Files of other hosts and files larger
+ * than 200 KB stay links. Front end only (not the admin, not the Elementor editor).
+ *
+ * @param string $tag    The <link> tag.
+ * @param string $handle The style's handle.
+ * @param string $href   The stylesheet URL.
+ * @param string $media  The media attribute.
+ * @return string
+ */
+function nh_child_inline_stylesheet( $tag, $handle, $href, $media ) {
+	if ( is_admin() || nh_child_is_elementor_preview() || ! is_string( $href ) || '' === $href ) {
+		return $tag;
+	}
+	$path_url = strtok( $href, '?' );
+	$roots    = array(
+		content_url()  => WP_CONTENT_DIR,
+		includes_url() => ABSPATH . WPINC . '/',
+	);
+	$file = '';
+	foreach ( $roots as $url => $dir ) {
+		$url = set_url_scheme( untrailingslashit( $url ), 'https' );
+		$cmp = set_url_scheme( $path_url, 'https' );
+		if ( 0 === strpos( $cmp, $url . '/' ) ) {
+			$file = untrailingslashit( $dir ) . substr( $cmp, strlen( $url ) );
+			break;
+		}
+	}
+	if ( '' === $file || '.css' !== substr( $file, -4 ) || false !== strpos( $file, '..' ) || ! is_readable( $file ) || filesize( $file ) > 200 * 1024 ) {
+		return $tag;
+	}
+	$css  = (string) file_get_contents( $file ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local stylesheet
+	$css  = preg_replace( '~/\*.*?\*/~s', '', $css );
+	$base = trailingslashit( dirname( $path_url ) );
+	$css  = preg_replace_callback(
+		'~url\(\s*([\'"]?)(?!data:|https?:|//|/|#)([^\'")]+)\1\s*\)~i',
+		static function ( $m ) use ( $base ) {
+			return 'url("' . $base . $m[2] . '")';
+		},
+		(string) $css
+	);
+	$media_attr = ( $media && 'all' !== $media ) ? ' media="' . esc_attr( $media ) . '"' : '';
+	return '<style id="' . esc_attr( $handle ) . '-css"' . $media_attr . '>' . trim( (string) $css ) . "</style>\n";
+}
+
+/**
+ * `wp_head` @3 (1.7.4, speed): on the home page, the hero photo is asked for at once, from the <head> (the same srcset and
+ * sizes as the <img>, WebP where it exists), instead of when the parser reaches it after the inline CSS. The photo is the
+ * attachment titled «nh4:hero-…» on the home's hero (templates/v4/media.json); looked up once a day.
+ */
+function nh_child_hero_preload() {
+	if ( ! is_front_page() || nh_child_is_elementor_preview() ) {
+		return;
+	}
+	$id = get_transient( 'nh_child_hero_id' );
+	if ( false === $id ) {
+		$data = (string) get_post_meta( (int) get_option( 'page_on_front' ), '_elementor_data', true );
+		$id   = 0;
+		if ( preg_match( '/\{"url":"[^"]*","id":"?(\d+)"?[^}]*\}[^{}]*"_css_classes":"[^"]*nh-hero__img/', $data, $m ) ) {
+			$id = (int) $m[1];
+		}
+		set_transient( 'nh_child_hero_id', $id, DAY_IN_SECONDS );
+	}
+	if ( ! $id ) {
+		return;
+	}
+	$attr = nh_child_hero_sizes( array(
+		'src'    => (string) wp_get_attachment_image_url( (int) $id, 'full' ),
+		'srcset' => (string) wp_get_attachment_image_srcset( (int) $id, 'full' ),
+	), get_post( (int) $id ) );
+	if ( empty( $attr['srcset'] ) || empty( $attr['sizes'] ) ) {
+		return;
+	}
+	printf( '<link rel="preload" as="image" href="%s" imagesrcset="%s" imagesizes="%s" fetchpriority="high">' . "\n",
+		esc_url( $attr['src'] ), esc_attr( $attr['srcset'] ), esc_attr( $attr['sizes'] ) );
 }

@@ -126,7 +126,7 @@ PAGE_KEYS = ("home", "main-home") + DOC_KEYS[1:]      # what @page-id:/@page: ma
 LINKABLE = ("home", "main-home")                       # @page: (permalinks) only for pages
 
 # the sections of the home page, top to bottom (spec 10 §1; the header floats over the hero)
-SECTIONS = ("hero", "specialties", "life", "snoezelen", "pro", "special-needs", "contact")   # v4.3 (Itzik 18.11); 26.11 (client): snoezelen moved up, right after «החיים בנווה האירוס» (the therapeutic rooms and activities)
+SECTIONS = ("hero", "special-needs", "specialties", "life", "pro", "snoezelen", "contact")   # v4.3 (Itzik 18.11); 26.11 (client): snoezelen moved up, right after «החיים בנווה האירוס» (the therapeutic rooms and activities)
 REVEAL_SKIP = ("hero",)                                # the first screen: nothing on it waits (spec 10 §3)
 
 PLAIN_TITLE = "שפה פשוטה — טיוטה"                      # the Navigator label of a plain twin (§4, §6)
@@ -1029,8 +1029,8 @@ class Builder:
     # ---- documents ------------------------------------------------------------------------------------------------------------
     def home(self):
         self.doc = "home"
-        return [self.hero(), self.specialties(), self.life(), self.snoezelen(), self.pro(),
-                self.special(), self.contact()]
+        return [self.hero(), self.special(), self.specialties(), self.life(), self.pro(),
+                self.snoezelen(), self.contact()]   # 06.12 (client): special-needs under the hero; pro and snoezelen swapped
 
 
 

@@ -49,7 +49,7 @@
    "content/v4/posts/post-973.json",
    "content/v4/posts/post-997.json"
   ],
-  "inputs_sha256": "89da72e79ffeebc9991c0780c4a0741ea1d403f30c2fc60f6a8540fc6bdf07df",
+  "inputs_sha256": "42f1e649dc347ef4f77ed796159a932c2c0d8245bfcb6777bc1b39a1ebac5219",
   "widgets": [
    "heading",
    "nested-accordion",

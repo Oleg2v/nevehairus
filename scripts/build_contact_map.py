@@ -2,14 +2,14 @@
 """The static map of «צור קשר» (Itzik 24.11): OpenStreetMap tiles around the registry address (המאה ואחד 1, נס ציונה),
 stitched once, a pin and «© OpenStreetMap» drawn on, saved as templates/v4/media/contact-map.jpg. Run by hand when the
 point changes; the site loads nothing from OpenStreetMap (only this file, from the media library).
-Source of the point: Nominatim (OpenStreetMap) «המאה ואחד 1 נס ציונה» -> house node 2347223818, 31.9365373, 34.7995074."""
+Source of the point (06.12): the Google Maps place «Neve ha-Irus Sanatorium» (nevehairus.com, 08-9403047), 31.9372657, 34.789728; OSM reverse: «המאה ואחד, רמת בן צבי»."""
 import io, math, os, sys, time, urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
-LAT, LON, Z = 31.9365373, 34.7995074, 17
+LAT, LON, Z = 31.9372657, 34.789728, 17
 W, H = 900, 600
 UA = "nevehairus-static-map/1.0 (one image for one page)"
-OUT = os.path.join(os.path.dirname(__file__), "..", "templates", "v4", "media", "contact-map.jpg")
+OUT = os.path.join(os.path.dirname(__file__), "..", "templates", "v4", "media", "contact-map-2.jpg")
 
 
 def world(lat, lon, z):

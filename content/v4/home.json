@@ -85,13 +85,13 @@
   "live_pdf_url": "https://www.nevehairus.com/wp-content/uploads/2017/08/%D7%9E%D7%A4%D7%A8%D7%98-%D7%9B%D7%A0%D7%99%D7%A1%D7%95%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA.pdf",
   "videos": {
     "kLAGTCOIWQE": {
-      "title": "אגף המגורים בנוה האירוס מספק מענה מלא לכל צורך של הדיירים. מעניק סביבת מחיה נוחה ונעימה."
+      "title": "אגף המגורים בנווה האירוס מספק מענה מלא לכל צורך של הדיירים. מעניק סביבת מחיה נוחה ונעימה."
     },
     "JQXm_Dku7tI": {
-      "title": "נוה האירוס – מעון לאנשים עם מוגבלות בנס ציונה"
+      "title": "נווה האירוס – מעון לאנשים עם מוגבלות בנס ציונה"
     },
     "Tkbqa08a5Ro": {
-      "title": "חדר סנוזלן - מעון נוה האירוס"
+      "title": "חדר סנוזלן - מעון נווה האירוס"
     }
   },
   "blocks": {
@@ -251,14 +251,14 @@
     },
     "about.video1.caption": {
       "kind": "text",
-      "full": "אגף המגורים בנוה האירוס מספק מענה מלא לכל צורך של הדיירים. מעניק סביבת מחיה נוחה ונעימה.",
+      "full": "אגף המגורים בנווה האירוס מספק מענה מלא לכל צורך של הדיירים. מעניק סביבת מחיה נוחה ונעימה.",
       "plain": null,
       "plain_status": null,
       "source": "YouTube title of kLAGTCOIWQE (oEmbed, channel «נוה האירוס»); the video sits in the live row under «קצת עלינו» (module 5d67e12924f97), no caption on live"
     },
     "about.video2.caption": {
       "kind": "text",
-      "full": "נוה האירוס – מעון לאנשים עם מוגבלות בנס ציונה",
+      "full": "נווה האירוס – מעון לאנשים עם מוגבלות בנס ציונה",
       "plain": null,
       "plain_status": null,
       "source": "YouTube title of JQXm_Dku7tI (oEmbed, channel «נוה האירוס»); live video module 61d17540b78ff, no caption on live"
@@ -384,7 +384,7 @@
     },
     "snoezelen.title": {
       "kind": "h2",
-      "full": "חדר סנוזלן בנוה האירוס",
+      "full": "חדר סנוזלן בנווה האירוס",
       "plain": null,
       "plain_status": null,
       "source": "live home, last row, heading module 6a15c0eebc840"
@@ -496,8 +496,8 @@
     },
     "contact.form.privacy": {
       "kind": "html",
-      "full": "מסירת הפרטים אינה חובה לפי חוק, אך בלעדיהם לא נוכל לחזור אליכם. הפרטים ישמשו רק לתיאום הביקור ולמענה לבקשה, יישמרו במאגר המידע של נוה האירוס בע״מ ולא יועברו לגורם אחר. אפשר לבקש לעיין במידע ולתקן אותו: <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.",
-      "plain": "לא חייבים לתת לנו את הפרטים.<br>בלי הפרטים לא נוכל לחזור אליכם.<br>הפרטים נשמרים אצלנו, בנוה האירוס, רק כדי לקבוע ביקור.<br>לא נותנים אותם לאף אחד אחר.<br>אפשר לבקש לראות אותם או לתקן אותם, בטלפון <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.",
+      "full": "מסירת הפרטים אינה חובה לפי חוק, אך בלעדיהם לא נוכל לחזור אליכם. הפרטים ישמשו רק לתיאום הביקור ולמענה לבקשה, יישמרו במאגר המידע של נווה האירוס בע״מ ולא יועברו לגורם אחר. אפשר לבקש לעיין במידע ולתקן אותו: <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.",
+      "plain": "לא חייבים לתת לנו את הפרטים.<br>בלי הפרטים לא נוכל לחזור אליכם.<br>הפרטים נשמרים אצלנו, בנווה האירוס, רק כדי לקבוע ביקור.<br>לא נותנים אותם לאף אחד אחר.<br>אפשר לבקש לראות אותם או לתקן אותם, בטלפון <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.",
       "plain_status": "draft",
       "source": "the visit form of the inner page (#33: plugin nh-door / NH_Forms «visit», its texts and NH_Settings messages); v4.3, Itzik 18.11; NH_Settings privacy_visit with {contact} = «: 08-9403047», and its plain twin"
     },

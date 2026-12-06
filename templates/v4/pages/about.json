@@ -49,7 +49,7 @@
    "content/v4/posts/post-973.json",
    "content/v4/posts/post-997.json"
   ],
-  "inputs_sha256": "89da72e79ffeebc9991c0780c4a0741ea1d403f30c2fc60f6a8540fc6bdf07df",
+  "inputs_sha256": "42f1e649dc347ef4f77ed796159a932c2c0d8245bfcb6777bc1b39a1ebac5219",
   "widgets": [
    "heading",
    "image-gallery",
@@ -250,7 +250,7 @@
        "id": "1ff2ad7",
        "elType": "widget",
        "settings": {
-        "title": "אודות - נוה האירוס",
+        "title": "אודות - נווה האירוס",
         "header_size": "h1",
         "_css_classes": "nh-full",
         "title_color": "#4A2D84",
@@ -316,7 +316,7 @@
          "id": "f6268fa",
          "elType": "widget",
          "settings": {
-          "editor": "<p>מעון נוה האירוס ובשמו ההיסטורי סנטוריום נס ציונה הוקם בשנת 1957 ע\"י המשפחות שטיינהרט, רשו וקוגן.</p><p>משנת 1995 נמצא המעון בפיקוח מלא של משרד הרווחה - האגף לטיפול באדם עם מוגבלות שכלית התפתחותית.</p><p>המעון מהווה בית חם לאנשים המתמודדים עם מוגבלות שכלית התפתחותית, הפרעות נפשיות וקשיי התנהגות ואשר זקוקים לתמיכה בחייהם היום יומיים.</p>",
+          "editor": "<p>מעון נווה האירוס ובשמו ההיסטורי סנטוריום נס ציונה הוקם בשנת 1957 ע\"י המשפחות שטיינהרט, רשו וקוגן.</p><p>משנת 1995 נמצא המעון בפיקוח מלא של משרד הרווחה - האגף לטיפול באדם עם מוגבלות שכלית התפתחותית.</p><p>המעון מהווה בית חם לאנשים המתמודדים עם מוגבלות שכלית התפתחותית, הפרעות נפשיות וקשיי התנהגות ואשר זקוקים לתמיכה בחייהם היום יומיים.</p>",
           "_css_classes": "nh-page__text nh-full",
           "text_color": "#1F2421",
           "link_color": "#4A2D84",
@@ -1341,7 +1341,7 @@
          "id": "6d0ade8",
          "elType": "widget",
          "settings": {
-          "editor": "<table><thead><tr><th scope=\"col\">תפקיד</th><th scope=\"col\">שם</th><th scope=\"col\">כתובת דוא\"ל</th></tr></thead><tbody><tr><td data-label=\"תפקיד\">מנהל המסגרת</td><td data-label=\"שם\">דוד אליהו</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus1@nevehairus.com\"><span class=\"nh-ltr\">irus1@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מזכירות המעון</td><td data-label=\"שם\">דנה עובדיה</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus3@nevehairus.com\"><span class=\"nh-ltr\">irus3@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהל חשבונות</td><td data-label=\"שם\">דוידה סודאי</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus4@nevehairus.com\"><span class=\"nh-ltr\">irus4@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהלת מחלקה סוציאלית וסגנית מנהל המעון</td><td data-label=\"שם\">עו\"ס איילת שטיינמן</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus7@nevehairus.com\"><span class=\"nh-ltr\">irus7@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">רכזת שירות סוציאלי</td><td data-label=\"שם\">ט'קם גטו</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus5@nevehairus.com\"><span class=\"nh-ltr\">irus5@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">רכזת תכניות קידום</td><td data-label=\"שם\">אירית רוזנברגר</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus6@nevehairus.com\"><span class=\"nh-ltr\">irus6@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהל המרפאה</td><td data-label=\"שם\">מוחמד עקל</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus8@nevehairus.com\"><span class=\"nh-ltr\">irus8@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהלת תחום תעסוקה ופנאי</td><td data-label=\"שם\">תמי שחר</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus9@nevehairus.com\"><span class=\"nh-ltr\">irus9@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהל קפסולה ב' ומנהל פרויקטים</td><td data-label=\"שם\">וונדיפראו אבי זגייה</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus2@nevehairus.com\"><span class=\"nh-ltr\">irus2@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">אם בית קפסולה ב'</td><td data-label=\"שם\">מימי הררי</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus10@nevehairus.com\"><span class=\"nh-ltr\">irus10@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">אם בית קפסולה א'</td><td data-label=\"שם\">שרה טטרואשווילי</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus11@nevehairus.com\"><span class=\"nh-ltr\">irus11@nevehairus.com</span></a></td></tr></tbody></table>",
+          "editor": "<table><thead><tr><th scope=\"col\">תפקיד</th><th scope=\"col\">שם</th><th scope=\"col\">כתובת דוא\"ל</th></tr></thead><tbody><tr><td data-label=\"תפקיד\">מנהל המסגרת</td><td data-label=\"שם\">דוד אליהו</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus1@nevehairus.com\"><span class=\"nh-ltr\">irus1@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מזכירות המעון</td><td data-label=\"שם\">דנה עובדיה</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus3@nevehairus.com\"><span class=\"nh-ltr\">irus3@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהל חשבונות</td><td data-label=\"שם\">דוידה סודאי</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus4@nevehairus.com\"><span class=\"nh-ltr\">irus4@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהלת מחלקה סוציאלית וסגנית מנהל המעון</td><td data-label=\"שם\">עו\"ס איילת שטיינמן</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus7@nevehairus.com\"><span class=\"nh-ltr\">irus7@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">רכזת שירות סוציאלי</td><td data-label=\"שם\">ט'קם גטו</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus5@nevehairus.com\"><span class=\"nh-ltr\">irus5@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">רכזת תכניות קידום</td><td data-label=\"שם\">אירית רוזנברגר</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus6@nevehairus.com\"><span class=\"nh-ltr\">irus6@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהל המרפאה</td><td data-label=\"שם\">מוחמד עקל</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus8@nevehairus.com\"><span class=\"nh-ltr\">irus8@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">מנהלת תחום תעסוקה ופנאי</td><td data-label=\"שם\">תמי שחר</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus9@nevehairus.com\"><span class=\"nh-ltr\">irus9@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">אם בית קפסולה ב'</td><td data-label=\"שם\">מימי הררי</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus10@nevehairus.com\"><span class=\"nh-ltr\">irus10@nevehairus.com</span></a></td></tr><tr><td data-label=\"תפקיד\">אם בית קפסולה א'</td><td data-label=\"שם\">שרה טטרואשווילי</td><td data-label=\"כתובת דוא&quot;ל\"><a href=\"mailto:irus11@nevehairus.com\"><span class=\"nh-ltr\">irus11@nevehairus.com</span></a></td></tr></tbody></table>",
           "_css_classes": "nh-table",
           "text_color": "#1F2421",
           "link_color": "#4A2D84",

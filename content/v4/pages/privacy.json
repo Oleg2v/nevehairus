@@ -10,7 +10,7 @@
  "blocks": {
   "h1": {
    "kind": "text",
-   "full": "מדיניות פרטיות נוה האירוס בע\"מ",
+   "full": "מדיניות פרטיות נווה האירוס בע\"מ",
    "plain": null,
    "no_plain": "the page's name"
   },
@@ -160,7 +160,7 @@
   },
   "s13": {
    "kind": "html",
-   "full": "<p>לשאלות אודות מדיניות פרטיות זו, למימוש זכויותיך, או בכל עניין אחר הקשור לפרטיות, אנא פנה אלינו:</p><p>שם החברה: נוה האירוס בע\"מ<br>כתובת: מעון נוה האירוס, נס ציונה.<br>דוא\"ל: <a href=\"mailto:irus1@nevehairus.com\"><span class=\"nh-ltr\">irus1@nevehairus.com</span></a><br>טלפון: <a href=\"tel:089403047\"><span class=\"nh-ltr\">089403047</span></a></p>",
+   "full": "<p>לשאלות אודות מדיניות פרטיות זו, למימוש זכויותיך, או בכל עניין אחר הקשור לפרטיות, אנא פנה אלינו:</p><p>שם החברה: נווה האירוס בע\"מ<br>כתובת: מעון נווה האירוס, נס ציונה.<br>דוא\"ל: <a href=\"mailto:irus1@nevehairus.com\"><span class=\"nh-ltr\">irus1@nevehairus.com</span></a><br>טלפון: <a href=\"tel:089403047\"><span class=\"nh-ltr\">089403047</span></a></p>",
    "plain": null,
    "no_plain": "legal text as the client sent it (Oleg 23.11: as is, not rewritten)"
   }

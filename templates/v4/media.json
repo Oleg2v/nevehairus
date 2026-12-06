@@ -2599,5 +2599,15 @@
   "height": 600,
   "faces": "none",
   "note": "24.11: static map of «צור קשר», OpenStreetMap tiles (© OpenStreetMap contributors, ODbL), made by scripts/build_contact_map.py; JPEG"
+ },
+ "contact-map-2": {
+  "file": "templates/v4/media/contact-map-2.jpg",
+  "alt": "ניווט עם Waze",
+  "title": "nh4:contact-map-2",
+  "source_url": "https://www.openstreetmap.org/?mlat=31.9372657&mlon=34.789728#map=17/31.9372657/34.789728",
+  "width": 900,
+  "height": 600,
+  "faces": "none",
+  "note": "06.12: the static map of «צור קשר» re-centred on the Google Maps place «Neve ha-Irus Sanatorium» (31.9372657, 34.789728); OpenStreetMap tiles (© OpenStreetMap contributors, ODbL), scripts/build_contact_map.py; JPEG"
  }
 }

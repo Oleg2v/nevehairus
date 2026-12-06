@@ -48,7 +48,7 @@
    "content/v4/posts/post-973.json",
    "content/v4/posts/post-997.json"
   ],
-  "inputs_sha256": "89da72e79ffeebc9991c0780c4a0741ea1d403f30c2fc60f6a8540fc6bdf07df",
+  "inputs_sha256": "42f1e649dc347ef4f77ed796159a932c2c0d8245bfcb6777bc1b39a1ebac5219",
   "widgets": [
    "button",
    "form",
@@ -769,6 +769,340 @@
         }
        ],
        "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a66c10a",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "container_type": "flex",
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "0",
+     "row": "0",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "flex_wrap": "nowrap",
+    "flex_wrap_tablet": "nowrap",
+    "flex_wrap_mobile": "nowrap",
+    "padding": {
+     "unit": "custom",
+     "top": "3.5rem",
+     "right": "0",
+     "bottom": "3.5rem",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "custom",
+     "top": "3rem",
+     "right": "0",
+     "bottom": "3rem",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "custom",
+     "top": "2.5rem",
+     "right": "0",
+     "bottom": "2.5rem",
+     "left": "0",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "css_classes": "nh-sec nh-sec--special-needs",
+    "_element_id": "special-needs",
+    "background_color": "#F7F1E7",
+    "__globals__": {
+     "background_color": "globals/colors?id=349c69f"
+    },
+    "_title": "מעון לבעלי צרכים מיוחדים"
+   },
+   "elements": [
+    {
+     "id": "fbd038f",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "boxed_width": {
+       "unit": "px",
+       "size": 860,
+       "sizes": []
+      },
+      "container_type": "flex",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "flex_wrap": "nowrap",
+      "flex_wrap_tablet": "nowrap",
+      "flex_wrap_mobile": "nowrap",
+      "flex_gap_mobile": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "40",
+       "bottom": "0",
+       "left": "40",
+       "isLinked": false
+      },
+      "padding_tablet": {
+       "unit": "px",
+       "top": "0",
+       "right": "32",
+       "bottom": "0",
+       "left": "32",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "0",
+       "right": "20",
+       "bottom": "0",
+       "left": "20",
+       "isLinked": false
+      },
+      "css_classes": "nh-sec__inner nh-reveal",
+      "_title": "תוכן"
+     },
+     "elements": [
+      {
+       "id": "8a866c9",
+       "elType": "widget",
+       "settings": {
+        "title": "מעון לבעלי צרכים מיוחדים",
+        "header_size": "h2",
+        "title_color": "#4A2D84",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=603f9ca"
+        }
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "393a44d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "flex_wrap": "nowrap",
+        "flex_wrap_tablet": "nowrap",
+        "flex_wrap_mobile": "nowrap",
+        "padding": {
+         "unit": "custom",
+         "top": "1.5rem",
+         "right": "1.5rem",
+         "bottom": "1.5rem",
+         "left": "1.5rem",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "4",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "12",
+         "right": "12",
+         "bottom": "12",
+         "left": "12",
+         "isLinked": true
+        },
+        "css_classes": "nh-framed nh-full",
+        "background_color": "#FFFFFF",
+        "border_color": "#4A2D84",
+        "__globals__": {
+         "background_color": "globals/colors?id=3efe2c1",
+         "border_color": "globals/colors?id=primary"
+        },
+        "_title": "שאלות"
+       },
+       "elements": [
+        {
+         "id": "543cfe0",
+         "elType": "widget",
+         "settings": {
+          "editor": "<ul><li>בכל פעם שאתם שומעים את המונח \"מעון לבעלי צרכים מיוחדים\" איזו תמונה עולה בראשכם?</li><li>בכל פעם שאתם שומעים את המונח \"מעון לבעלי צרכים מיוחדים\" איזו הרגשה עולה לכם בגוף?</li></ul><p>לא כזו איכותית ולא כזו נעימה, נכון? בדיוק.</p>",
+          "text_color": "#1F2421",
+          "link_color": "#4A2D84",
+          "link_hover_color": "#3A2269",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "link_color": "globals/colors?id=primary",
+           "link_hover_color": "globals/colors?id=78b4a18",
+           "typography_typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "1ebed93",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>מעון לבעלי צרכים מיוחדים הוא מקום. בית. (אפילו) לכל החיים, הן לדיירים בו והן למשפחותיהם. הצוותים העובדים במעון נווה האירוס עברו הכשרות מקצועיות, ימי עיון והדרכות, על מנת למקד את תכנית הטיפול האישית, המתאימה לכל אחד ואחת מדיירי המעון. כמעון לבעלי צרכים מיוחדים, מעון נווה האירוס, שואף להתקדם ומתקדם בכל יום לשיפור המיומנויות והכלים היומיומיים לשילוב בחברה, שכן, ישנם דיירים ברמות תפקוד שונות, המאפשרות להם/ן, יחד עם הכשרה וליווי צמוד של הצוות המטפל, להשתלב בעבודה, לגור באופן עצמאי, עם דיירים נוספים (תוך חונכות איש צוות אשר קיבל הכשרה מתאימה) ובכלל, בנווה האירוס, עושים ונעשה את המקסימום על מנת לוודא כי כל הדיירים יקבלו טיפול צמוד ומתאים בהתאם לקשיים של כל אחד ואחת.</p>",
+        "_css_classes": "nh-full",
+        "text_color": "#1F2421",
+        "link_color": "#4A2D84",
+        "link_hover_color": "#3A2269",
+        "__globals__": {
+         "text_color": "globals/colors?id=text",
+         "link_color": "globals/colors?id=primary",
+         "link_hover_color": "globals/colors?id=78b4a18",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "c463796",
+       "elType": "widget",
+       "settings": {
+        "items": [
+         {
+          "item_title": "להמשך קריאה",
+          "element_css_id": "",
+          "_id": "e2ec4d8"
+         }
+        ],
+        "default_state": "all_collapsed",
+        "max_items_expended": "multiple",
+        "n_accordion_animation_duration": {
+         "unit": "ms",
+         "size": 0,
+         "sizes": []
+        },
+        "title_tag": "span",
+        "accordion_item_title_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_icon_active": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "nh-more nh-full",
+        "normal_title_color": "#4A2D84",
+        "hover_title_color": "#3A2269",
+        "active_title_color": "#4A2D84",
+        "normal_icon_color": "#4A2D84",
+        "hover_icon_color": "#3A2269",
+        "active_icon_color": "#4A2D84",
+        "__globals__": {
+         "normal_title_color": "globals/colors?id=primary",
+         "hover_title_color": "globals/colors?id=78b4a18",
+         "active_title_color": "globals/colors?id=primary",
+         "normal_icon_color": "globals/colors?id=primary",
+         "hover_icon_color": "globals/colors?id=78b4a18",
+         "active_icon_color": "globals/colors?id=primary",
+         "title_typography_typography": "globals/typography?id=accent"
+        }
+       },
+       "elements": [
+        {
+         "id": "d4daa28",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "container_type": "flex",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px"
+          },
+          "flex_wrap": "nowrap",
+          "flex_wrap_tablet": "nowrap",
+          "flex_wrap_mobile": "nowrap",
+          "padding": {
+           "unit": "px",
+           "top": "16",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "להמשך קריאה"
+         },
+         "elements": [
+          {
+           "id": "b543d10",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>מעון לבעלי צרכים מיוחדים צריך להיות כזה המאפשר גם למשפחות הדיירים, לקחת חלק בחייהם, גם אם אינם גרים בביתם השורשי. האפשרות להגיע למעון, לבקר, לטייל בין החללים השונים, צריכה להיות מובנת מאליה ולא ממודרת. השיתוף בין הנהלת המעון, הצוותים המטפלים השונים, לבין משפחות הדיירים, מאפשר תקשורת פתוחה, שקיפות ושיתוף פעולה בכל הקשור לחיי היומיום במעון ולחזון העתידי שלו. משפחות הדיירים מהווות חלק בלתי נפרד מהצוות התומך, המקיף את הדייר ועל כך, מעצימים את הביטחון שלו/ה, מאפשרים להתפנות לטיפולים השונים ולהתקדמות בדרך. התקשורת בין המשפחות לצוותים היא חלק בלתי נפרד מהצלחתו של מעון לבעלי צרכים מיוחדים, שכן, ישנם מעגלי תקשורת אשר נפתחים ונסגרים בכל פעם, והיות וישנם דיירים אשר נמצאים גם במסגרות חוץ, חד יומיות, חשוב להנהלת מעון נווה האירוס, להיות בקשר רציף עם המשפחות וזאת על מנת לשמר את תהליך הטיפול ולהתקדם בכל פעם, קצת, צעד צעד.</p><p>מעון לבעלי צרכים מיוחדים, הוא מקום מיוחד, ייחודי ורגיש מאד. העבודה עם אוכלוסייה בעלת צרכים מיוחדים היא זכות גדולה ועדיין לא כולם בוחרים בה ולכן, הצוותים בנווה האירוס נבחרו בקפידה תוך התייחסות ספציפית לכישורים מתאימים וכמובן, לב רחב וסבלנות אין קץ, שכן, הטיפול באוכלוסייה שכזו, אינו מניב תוצאות מיידיות (וכאלו שגם לא מניב כלל) ולכן, נדרשת סבלנות גדולה ונתינה ענקית.</p><p>הצוותים השונים, העובדים עם הדיירים, עושים את המקסימום על מנת לאפשר לכל אחד מהדיירים במעון את הרווחה המגיעה לכל אחד ואחת מהם. הליווי, האכפתיות, תשומת הלב, גם לפרטים הקטנים ביותר, כי זהו חלק מהחזון שלנו בנווה האירוס, אותו אנו מגשימים בכל יום ויום וזמינים גם עבור משפחותיהם של הדיירים ומאפשרים ערוצי תקשורת פתוחים עם הנהלת המעון והצוותים הרלוונטיים.</p><p>מעון לבעלי צרכים מיוחדים נווה האירוס, הוא מקום מיוחד, עם אנשים מיוחדים לאנשים מיוחדים. נשמח לארח אתכם למפגשי היכרות והתרשמות ולספק כל מידע הדרוש לכם.</p>",
+            "text_color": "#1F2421",
+            "link_color": "#4A2D84",
+            "link_hover_color": "#3A2269",
+            "__globals__": {
+             "text_color": "globals/colors?id=text",
+             "link_color": "globals/colors?id=primary",
+             "link_hover_color": "globals/colors?id=78b4a18",
+             "typography_typography": "globals/typography?id=text"
+            }
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "widgetType": "nested-accordion"
+      },
+      {
+       "id": "f48fa3c",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>יש אנשים שחושבים שמעון לאנשים עם מוגבלות הוא מקום לא כל כך נעים.</p><p>נווה האירוס הוא מעון לאנשים עם מוגבלות.</p><p>המעון הוא בית. הוא יכול להיות בית לכל החיים. הוא בית לדיירים ולדיירות, וגם למשפחות שלהם.</p><p>אנשי הצוות במעון עברו הכשרות מקצועיות, כדי להתאים לכל דייר ודיירת תכנית טיפול אישית.</p><p>אנחנו עוזרים לדיירים ולדיירות להשתפר בדברים של יום יום. המטרה היא שיהיו חלק מהחברה.</p><p>בעזרת הצוות, יש דיירים ודיירות שיכולים לעבוד. יש גם דיירים ודיירות שיכולים לגור באופן עצמאי, עם דיירים אחרים. איש צוות מלווה אותם.</p><p>אנחנו עושים כמה שאפשר כדי שכל דייר ודיירת יקבלו טיפול צמוד שמתאים להם. הצוות שם לב גם לדברים הכי קטנים.</p><p>חשוב לנו שהמשפחות יהיו חלק מהחיים של הדיירים והדיירות. חשוב לנו שהמשפחות יוכלו לבוא, לבקר ולהסתובב במעון.</p><p>ההנהלה, הצוות והמשפחות עובדים יחד. הם מדברים בפתיחות על החיים במעון ועל העתיד שלו.</p><p>המשפחות תומכות בדיירים ובדיירות. כך הדיירים והדיירות מרגישים בטוחים יותר, ויכולים להתקדם.</p><p>הצוות זמין גם למשפחות. חשוב לנו להיות בקשר קבוע עם המשפחות. הקשר עוזר להמשיך בטיפול ולהתקדם, צעד אחרי צעד.</p><p>לעבוד עם אנשים עם מוגבלות זו זכות גדולה. לא כל אחד בוחר בעבודה הזאת. לכן בחרנו את אנשי הצוות בתשומת לב. חיפשנו אנשים עם כישורים מתאימים, לב רחב והרבה סבלנות.</p><p>נווה האירוס הוא מקום מיוחד. נשמח שתבואו להכיר אותנו. נשמח לתת לכם מידע.</p>",
+        "_css_classes": "nh-plain",
+        "text_color": "#1F2421",
+        "link_color": "#4A2D84",
+        "link_hover_color": "#3A2269",
+        "__globals__": {
+         "text_color": "globals/colors?id=text",
+         "link_color": "globals/colors?id=primary",
+         "link_hover_color": "globals/colors?id=78b4a18",
+         "typography_typography": "globals/typography?id=text"
+        },
+        "_title": "שפה פשוטה — טיוטה"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
       }
      ],
      "isInner": true
@@ -1952,7 +2286,7 @@
            "id": "d8e2463",
            "elType": "widget",
            "settings": {
-            "editor": "<p>אגף המגורים בנוה האירוס מספק מענה מלא לכל צורך של הדיירים. מעניק סביבת מחיה נוחה ונעימה.</p>",
+            "editor": "<p>אגף המגורים בנווה האירוס מספק מענה מלא לכל צורך של הדיירים. מעניק סביבת מחיה נוחה ונעימה.</p>",
             "_padding": {
              "unit": "custom",
              "top": ".875rem",
@@ -2058,7 +2392,7 @@
            "id": "b78d999",
            "elType": "widget",
            "settings": {
-            "editor": "<p>נוה האירוס – מעון לאנשים עם מוגבלות בנס ציונה</p>",
+            "editor": "<p>נווה האירוס – מעון לאנשים עם מוגבלות בנס ציונה</p>",
             "_padding": {
              "unit": "custom",
              "top": ".875rem",
@@ -2342,370 +2676,6 @@
            },
            "elements": [],
            "widgetType": "text-editor"
-          }
-         ],
-         "isInner": true
-        }
-       ],
-       "isInner": true
-      }
-     ],
-     "isInner": true
-    }
-   ],
-   "isInner": false
-  },
-  {
-   "id": "9b4982b",
-   "elType": "container",
-   "settings": {
-    "content_width": "full",
-    "container_type": "flex",
-    "flex_direction": "column",
-    "flex_gap": {
-     "column": "0",
-     "row": "0",
-     "isLinked": true,
-     "unit": "px"
-    },
-    "flex_wrap": "nowrap",
-    "flex_wrap_tablet": "nowrap",
-    "flex_wrap_mobile": "nowrap",
-    "padding": {
-     "unit": "custom",
-     "top": "3.5rem",
-     "right": "0",
-     "bottom": "3.5rem",
-     "left": "0",
-     "isLinked": false
-    },
-    "padding_tablet": {
-     "unit": "custom",
-     "top": "3rem",
-     "right": "0",
-     "bottom": "3rem",
-     "left": "0",
-     "isLinked": false
-    },
-    "padding_mobile": {
-     "unit": "custom",
-     "top": "2.5rem",
-     "right": "0",
-     "bottom": "2.5rem",
-     "left": "0",
-     "isLinked": false
-    },
-    "background_background": "classic",
-    "css_classes": "nh-sec nh-sec--snoezelen",
-    "_element_id": "snoezelen",
-    "background_color": "#F7F1E7",
-    "__globals__": {
-     "background_color": "globals/colors?id=349c69f"
-    },
-    "_title": "חדר סנוזלן"
-   },
-   "elements": [
-    {
-     "id": "67fdea9",
-     "elType": "container",
-     "settings": {
-      "content_width": "boxed",
-      "boxed_width": {
-       "unit": "px",
-       "size": 1320,
-       "sizes": []
-      },
-      "container_type": "flex",
-      "flex_direction": "column",
-      "flex_gap": {
-       "column": "32",
-       "row": "32",
-       "isLinked": true,
-       "unit": "px"
-      },
-      "flex_wrap": "nowrap",
-      "flex_wrap_tablet": "nowrap",
-      "flex_wrap_mobile": "nowrap",
-      "flex_gap_mobile": {
-       "column": "24",
-       "row": "24",
-       "isLinked": true,
-       "unit": "px"
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "40",
-       "bottom": "0",
-       "left": "40",
-       "isLinked": false
-      },
-      "padding_tablet": {
-       "unit": "px",
-       "top": "0",
-       "right": "32",
-       "bottom": "0",
-       "left": "32",
-       "isLinked": false
-      },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "0",
-       "right": "20",
-       "bottom": "0",
-       "left": "20",
-       "isLinked": false
-      },
-      "css_classes": "nh-sec__inner nh-reveal",
-      "_title": "תוכן"
-     },
-     "elements": [
-      {
-       "id": "36b02f5",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "container_type": "grid",
-        "grid_columns_grid": {
-         "unit": "custom",
-         "size": "7fr 5fr",
-         "sizes": []
-        },
-        "grid_columns_grid_tablet": {
-         "unit": "custom",
-         "size": "7fr 5fr",
-         "sizes": []
-        },
-        "grid_columns_grid_mobile": {
-         "unit": "fr",
-         "size": 1,
-         "sizes": []
-        },
-        "grid_rows_grid": {
-         "unit": "custom",
-         "size": "auto",
-         "sizes": []
-        },
-        "grid_gaps": {
-         "column": "48",
-         "row": "32",
-         "isLinked": false,
-         "unit": "px"
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "grid_align_items": "center",
-        "_title": "טקסט וסרטון"
-       },
-       "elements": [
-        {
-         "id": "29b0afc",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "container_type": "flex",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "16",
-           "row": "16",
-           "isLinked": true,
-           "unit": "px"
-          },
-          "flex_wrap": "nowrap",
-          "flex_wrap_tablet": "nowrap",
-          "flex_wrap_mobile": "nowrap",
-          "padding": {
-           "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": true
-          },
-          "_title": "טקסט"
-         },
-         "elements": [
-          {
-           "id": "6fd8892",
-           "elType": "widget",
-           "settings": {
-            "title": "חדר סנוזלן בנוה האירוס",
-            "header_size": "h2",
-            "title_color": "#4A2D84",
-            "__globals__": {
-             "title_color": "globals/colors?id=primary",
-             "typography_typography": "globals/typography?id=603f9ca"
-            }
-           },
-           "elements": [],
-           "widgetType": "heading"
-          },
-          {
-           "id": "fa6a3b1",
-           "elType": "widget",
-           "settings": {
-            "editor": "<p>חדר סנוזלן הוא סביבה רב-חושית מבוקרת, המשלבת גירויים אופטיים, קוליים, ריחיים ותחושתיים (מגע) להרפיה, ויסות רגשי וטיפול. החדר המרופד מציע חוויה מותאמת אישית, לרוב לילדים ואנשים עם מוגבלויות, אוטיזם, או קשיים בוויסות החושי, ומטרתו ליצור איזון בין רוגע לעוררות:</p>",
-            "_css_classes": "nh-full",
-            "text_color": "#1F2421",
-            "link_color": "#4A2D84",
-            "link_hover_color": "#3A2269",
-            "__globals__": {
-             "text_color": "globals/colors?id=text",
-             "link_color": "globals/colors?id=primary",
-             "link_hover_color": "globals/colors?id=78b4a18",
-             "typography_typography": "globals/typography?id=text"
-            }
-           },
-           "elements": [],
-           "widgetType": "text-editor"
-          },
-          {
-           "id": "2f5ae35",
-           "elType": "widget",
-           "settings": {
-            "editor": "<ul><li><strong>סביבה רב-חושית</strong>: שילוב של אורות, צלילים, ריחות ומרקמים שונים.</li><li><strong>עיצוב מרגיע</strong>: חדר מרופד, לעיתים קרובות לבן, המשרה תחושת ביטחון ונעימות.</li><li><strong>גירויים מותאמים</strong>: סיבים אופטיים, עמודי בועות, מקרנים, מוזיקה רגועה ואביזרי מגע.</li><li><strong>התאמה אישית</strong>: המטפל מתאים את עוצמת הגירויים למטופל, במטרה להביא להרפיה.</li></ul>",
-            "_css_classes": "nh-checklist nh-full",
-            "text_color": "#1F2421",
-            "link_color": "#4A2D84",
-            "link_hover_color": "#3A2269",
-            "__globals__": {
-             "text_color": "globals/colors?id=text",
-             "link_color": "globals/colors?id=primary",
-             "link_hover_color": "globals/colors?id=78b4a18",
-             "typography_typography": "globals/typography?id=text"
-            }
-           },
-           "elements": [],
-           "widgetType": "text-editor"
-          },
-          {
-           "id": "91501b1",
-           "elType": "widget",
-           "settings": {
-            "editor": "<p>חדר סנוזלן הוא חדר שיש בו דברים לראות, לשמוע, להריח ולגעת.</p><p>משתמשים בחדר כדי להירגע. משתמשים בו גם לטיפול.</p><p>חדר כזה מתאים בדרך כלל לאנשים עם מוגבלות או עם אוטיזם.</p><p>בחדר כזה יש:</p><ul><li>חוטים שמאירים.</li><li>עמודים עם בועות.</li><li>מקרנים.</li><li>מוזיקה רגועה.</li><li>דברים לגעת בהם.</li></ul><p>החדר מרופד, והרבה פעמים הוא לבן. בחדר מרגישים בטוחים, ונעים להיות בו.</p><p>המטפל או המטפלת מתאימים את החדר לכל אדם. למשל, הם קובעים כמה חזקים יהיו האורות והצלילים. המטרה היא לעזור לאדם להירגע.</p>",
-            "_css_classes": "nh-plain",
-            "text_color": "#1F2421",
-            "link_color": "#4A2D84",
-            "link_hover_color": "#3A2269",
-            "__globals__": {
-             "text_color": "globals/colors?id=text",
-             "link_color": "globals/colors?id=primary",
-             "link_hover_color": "globals/colors?id=78b4a18",
-             "typography_typography": "globals/typography?id=text"
-            },
-            "_title": "שפה פשוטה — טיוטה"
-           },
-           "elements": [],
-           "widgetType": "text-editor"
-          },
-          {
-           "id": "7fc77d7",
-           "elType": "widget",
-           "settings": {
-            "editor": "<p>חדר הסנוזלן הוקם בסיוע ובאדיבות המוסד לביטוח לאומי</p>",
-            "_css_classes": "nh-credit nh-full",
-            "text_color": "#4F5550",
-            "link_color": "#4A2D84",
-            "link_hover_color": "#3A2269",
-            "__globals__": {
-             "text_color": "globals/colors?id=161ef55",
-             "link_color": "globals/colors?id=primary",
-             "link_hover_color": "globals/colors?id=78b4a18",
-             "typography_typography": "globals/typography?id=504434a"
-            }
-           },
-           "elements": [],
-           "widgetType": "text-editor"
-          },
-          {
-           "id": "4edd22a",
-           "elType": "widget",
-           "settings": {
-            "editor": "<p>ביטוח לאומי עזר להקים את החדר.</p>",
-            "_css_classes": "nh-credit nh-plain",
-            "text_color": "#4F5550",
-            "link_color": "#4A2D84",
-            "link_hover_color": "#3A2269",
-            "__globals__": {
-             "text_color": "globals/colors?id=161ef55",
-             "link_color": "globals/colors?id=primary",
-             "link_hover_color": "globals/colors?id=78b4a18",
-             "typography_typography": "globals/typography?id=504434a"
-            },
-            "_title": "שפה פשוטה — טיוטה"
-           },
-           "elements": [],
-           "widgetType": "text-editor"
-          }
-         ],
-         "isInner": true
-        },
-        {
-         "id": "7c4c19a",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "container_type": "flex",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "0",
-           "row": "0",
-           "isLinked": true,
-           "unit": "px"
-          },
-          "flex_wrap": "nowrap",
-          "flex_wrap_tablet": "nowrap",
-          "flex_wrap_mobile": "nowrap",
-          "flex_align_items": "center",
-          "padding": {
-           "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": true
-          },
-          "_title": "סרטון"
-         },
-         "elements": [
-          {
-           "id": "90a4dc0",
-           "elType": "widget",
-           "settings": {
-            "video_type": "youtube",
-            "youtube_url": "https://www.youtube.com/watch?v=Tkbqa08a5Ro",
-            "lazy_load": "yes",
-            "yt_privacy": "yes",
-            "rel": "",
-            "show_image_overlay": "yes",
-            "image_overlay": {
-             "url": "",
-             "id": "@media:video-Tkbqa08a5Ro",
-             "size": "",
-             "alt": "",
-             "source": "library"
-            },
-            "image_overlay_size": "full",
-            "show_play_icon": "yes",
-            "lightbox": "",
-            "aspect_ratio": "916",
-            "_element_width": "initial",
-            "_element_custom_width": {
-             "unit": "px",
-             "size": 270,
-             "sizes": []
-            },
-            "_flex_align_self": "center",
-            "_css_classes": "nh-phone-frame"
-           },
-           "elements": [],
-           "widgetType": "video"
           }
          ],
          "isInner": true
@@ -3404,7 +3374,7 @@
    "isInner": false
   },
   {
-   "id": "a66c10a",
+   "id": "9b4982b",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -3444,30 +3414,30 @@
      "isLinked": false
     },
     "background_background": "classic",
-    "css_classes": "nh-sec nh-sec--special-needs",
-    "_element_id": "special-needs",
+    "css_classes": "nh-sec nh-sec--snoezelen",
+    "_element_id": "snoezelen",
     "background_color": "#F7F1E7",
     "__globals__": {
      "background_color": "globals/colors?id=349c69f"
     },
-    "_title": "מעון לבעלי צרכים מיוחדים"
+    "_title": "חדר סנוזלן"
    },
    "elements": [
     {
-     "id": "fbd038f",
+     "id": "67fdea9",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
       "boxed_width": {
        "unit": "px",
-       "size": 860,
+       "size": 1320,
        "sizes": []
       },
       "container_type": "flex",
       "flex_direction": "column",
       "flex_gap": {
-       "column": "24",
-       "row": "24",
+       "column": "32",
+       "row": "32",
        "isLinked": true,
        "unit": "px"
       },
@@ -3509,159 +3479,51 @@
      },
      "elements": [
       {
-       "id": "8a866c9",
-       "elType": "widget",
-       "settings": {
-        "title": "מעון לבעלי צרכים מיוחדים",
-        "header_size": "h2",
-        "title_color": "#4A2D84",
-        "__globals__": {
-         "title_color": "globals/colors?id=primary",
-         "typography_typography": "globals/typography?id=603f9ca"
-        }
-       },
-       "elements": [],
-       "widgetType": "heading"
-      },
-      {
-       "id": "393a44d",
+       "id": "36b02f5",
        "elType": "container",
        "settings": {
         "content_width": "full",
-        "container_type": "flex",
-        "flex_direction": "column",
-        "flex_gap": {
-         "column": "0",
-         "row": "0",
-         "isLinked": true,
-         "unit": "px"
-        },
-        "flex_wrap": "nowrap",
-        "flex_wrap_tablet": "nowrap",
-        "flex_wrap_mobile": "nowrap",
-        "padding": {
+        "container_type": "grid",
+        "grid_columns_grid": {
          "unit": "custom",
-         "top": "1.5rem",
-         "right": "1.5rem",
-         "bottom": "1.5rem",
-         "left": "1.5rem",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "border_border": "solid",
-        "border_width": {
-         "unit": "px",
-         "top": "0",
-         "right": "4",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": false
-        },
-        "border_radius": {
-         "unit": "px",
-         "top": "12",
-         "right": "12",
-         "bottom": "12",
-         "left": "12",
-         "isLinked": true
-        },
-        "css_classes": "nh-framed nh-full",
-        "background_color": "#FFFFFF",
-        "border_color": "#4A2D84",
-        "__globals__": {
-         "background_color": "globals/colors?id=3efe2c1",
-         "border_color": "globals/colors?id=primary"
-        },
-        "_title": "שאלות"
-       },
-       "elements": [
-        {
-         "id": "543cfe0",
-         "elType": "widget",
-         "settings": {
-          "editor": "<ul><li>בכל פעם שאתם שומעים את המונח \"מעון לבעלי צרכים מיוחדים\" איזו תמונה עולה בראשכם?</li><li>בכל פעם שאתם שומעים את המונח \"מעון לבעלי צרכים מיוחדים\" איזו הרגשה עולה לכם בגוף?</li></ul><p>לא כזו איכותית ולא כזו נעימה, נכון? בדיוק.</p>",
-          "text_color": "#1F2421",
-          "link_color": "#4A2D84",
-          "link_hover_color": "#3A2269",
-          "__globals__": {
-           "text_color": "globals/colors?id=text",
-           "link_color": "globals/colors?id=primary",
-           "link_hover_color": "globals/colors?id=78b4a18",
-           "typography_typography": "globals/typography?id=text"
-          }
-         },
-         "elements": [],
-         "widgetType": "text-editor"
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "1ebed93",
-       "elType": "widget",
-       "settings": {
-        "editor": "<p>מעון לבעלי צרכים מיוחדים הוא מקום. בית. (אפילו) לכל החיים, הן לדיירים בו והן למשפחותיהם. הצוותים העובדים במעון נווה האירוס עברו הכשרות מקצועיות, ימי עיון והדרכות, על מנת למקד את תכנית הטיפול האישית, המתאימה לכל אחד ואחת מדיירי המעון. כמעון לבעלי צרכים מיוחדים, מעון נווה האירוס, שואף להתקדם ומתקדם בכל יום לשיפור המיומנויות והכלים היומיומיים לשילוב בחברה, שכן, ישנם דיירים ברמות תפקוד שונות, המאפשרות להם/ן, יחד עם הכשרה וליווי צמוד של הצוות המטפל, להשתלב בעבודה, לגור באופן עצמאי, עם דיירים נוספים (תוך חונכות איש צוות אשר קיבל הכשרה מתאימה) ובכלל, בנווה האירוס, עושים ונעשה את המקסימום על מנת לוודא כי כל הדיירים יקבלו טיפול צמוד ומתאים בהתאם לקשיים של כל אחד ואחת.</p>",
-        "_css_classes": "nh-full",
-        "text_color": "#1F2421",
-        "link_color": "#4A2D84",
-        "link_hover_color": "#3A2269",
-        "__globals__": {
-         "text_color": "globals/colors?id=text",
-         "link_color": "globals/colors?id=primary",
-         "link_hover_color": "globals/colors?id=78b4a18",
-         "typography_typography": "globals/typography?id=text"
-        }
-       },
-       "elements": [],
-       "widgetType": "text-editor"
-      },
-      {
-       "id": "c463796",
-       "elType": "widget",
-       "settings": {
-        "items": [
-         {
-          "item_title": "להמשך קריאה",
-          "element_css_id": "",
-          "_id": "e2ec4d8"
-         }
-        ],
-        "default_state": "all_collapsed",
-        "max_items_expended": "multiple",
-        "n_accordion_animation_duration": {
-         "unit": "ms",
-         "size": 0,
+         "size": "7fr 5fr",
          "sizes": []
         },
-        "title_tag": "span",
-        "accordion_item_title_icon": {
-         "value": "fas fa-plus",
-         "library": "fa-solid"
+        "grid_columns_grid_tablet": {
+         "unit": "custom",
+         "size": "7fr 5fr",
+         "sizes": []
         },
-        "accordion_item_title_icon_active": {
-         "value": "fas fa-minus",
-         "library": "fa-solid"
+        "grid_columns_grid_mobile": {
+         "unit": "fr",
+         "size": 1,
+         "sizes": []
         },
-        "_css_classes": "nh-more nh-full",
-        "normal_title_color": "#4A2D84",
-        "hover_title_color": "#3A2269",
-        "active_title_color": "#4A2D84",
-        "normal_icon_color": "#4A2D84",
-        "hover_icon_color": "#3A2269",
-        "active_icon_color": "#4A2D84",
-        "__globals__": {
-         "normal_title_color": "globals/colors?id=primary",
-         "hover_title_color": "globals/colors?id=78b4a18",
-         "active_title_color": "globals/colors?id=primary",
-         "normal_icon_color": "globals/colors?id=primary",
-         "hover_icon_color": "globals/colors?id=78b4a18",
-         "active_icon_color": "globals/colors?id=primary",
-         "title_typography_typography": "globals/typography?id=accent"
-        }
+        "grid_rows_grid": {
+         "unit": "custom",
+         "size": "auto",
+         "sizes": []
+        },
+        "grid_gaps": {
+         "column": "48",
+         "row": "32",
+         "isLinked": false,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "grid_align_items": "center",
+        "_title": "טקסט וסרטון"
        },
        "elements": [
         {
-         "id": "d4daa28",
+         "id": "29b0afc",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3678,20 +3540,36 @@
           "flex_wrap_mobile": "nowrap",
           "padding": {
            "unit": "px",
-           "top": "16",
+           "top": "0",
            "right": "0",
            "bottom": "0",
            "left": "0",
-           "isLinked": false
+           "isLinked": true
           },
-          "_title": "להמשך קריאה"
+          "_title": "טקסט"
          },
          "elements": [
           {
-           "id": "b543d10",
+           "id": "6fd8892",
            "elType": "widget",
            "settings": {
-            "editor": "<p>מעון לבעלי צרכים מיוחדים צריך להיות כזה המאפשר גם למשפחות הדיירים, לקחת חלק בחייהם, גם אם אינם גרים בביתם השורשי. האפשרות להגיע למעון, לבקר, לטייל בין החללים השונים, צריכה להיות מובנת מאליה ולא ממודרת. השיתוף בין הנהלת המעון, הצוותים המטפלים השונים, לבין משפחות הדיירים, מאפשר תקשורת פתוחה, שקיפות ושיתוף פעולה בכל הקשור לחיי היומיום במעון ולחזון העתידי שלו. משפחות הדיירים מהווות חלק בלתי נפרד מהצוות התומך, המקיף את הדייר ועל כך, מעצימים את הביטחון שלו/ה, מאפשרים להתפנות לטיפולים השונים ולהתקדמות בדרך. התקשורת בין המשפחות לצוותים היא חלק בלתי נפרד מהצלחתו של מעון לבעלי צרכים מיוחדים, שכן, ישנם מעגלי תקשורת אשר נפתחים ונסגרים בכל פעם, והיות וישנם דיירים אשר נמצאים גם במסגרות חוץ, חד יומיות, חשוב להנהלת מעון נווה האירוס, להיות בקשר רציף עם המשפחות וזאת על מנת לשמר את תהליך הטיפול ולהתקדם בכל פעם, קצת, צעד צעד.</p><p>מעון לבעלי צרכים מיוחדים, הוא מקום מיוחד, ייחודי ורגיש מאד. העבודה עם אוכלוסייה בעלת צרכים מיוחדים היא זכות גדולה ועדיין לא כולם בוחרים בה ולכן, הצוותים בנווה האירוס נבחרו בקפידה תוך התייחסות ספציפית לכישורים מתאימים וכמובן, לב רחב וסבלנות אין קץ, שכן, הטיפול באוכלוסייה שכזו, אינו מניב תוצאות מיידיות (וכאלו שגם לא מניב כלל) ולכן, נדרשת סבלנות גדולה ונתינה ענקית.</p><p>הצוותים השונים, העובדים עם הדיירים, עושים את המקסימום על מנת לאפשר לכל אחד מהדיירים במעון את הרווחה המגיעה לכל אחד ואחת מהם. הליווי, האכפתיות, תשומת הלב, גם לפרטים הקטנים ביותר, כי זהו חלק מהחזון שלנו בנווה האירוס, אותו אנו מגשימים בכל יום ויום וזמינים גם עבור משפחותיהם של הדיירים ומאפשרים ערוצי תקשורת פתוחים עם הנהלת המעון והצוותים הרלוונטיים.</p><p>מעון לבעלי צרכים מיוחדים נווה האירוס, הוא מקום מיוחד, עם אנשים מיוחדים לאנשים מיוחדים. נשמח לארח אתכם למפגשי היכרות והתרשמות ולספק כל מידע הדרוש לכם.</p>",
+            "title": "חדר סנוזלן בנווה האירוס",
+            "header_size": "h2",
+            "title_color": "#4A2D84",
+            "__globals__": {
+             "title_color": "globals/colors?id=primary",
+             "typography_typography": "globals/typography?id=603f9ca"
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "fa6a3b1",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>חדר סנוזלן הוא סביבה רב-חושית מבוקרת, המשלבת גירויים אופטיים, קוליים, ריחיים ותחושתיים (מגע) להרפיה, ויסות רגשי וטיפול. החדר המרופד מציע חוויה מותאמת אישית, לרוב לילדים ואנשים עם מוגבלויות, אוטיזם, או קשיים בוויסות החושי, ומטרתו ליצור איזון בין רוגע לעוררות:</p>",
+            "_css_classes": "nh-full",
             "text_color": "#1F2421",
             "link_color": "#4A2D84",
             "link_hover_color": "#3A2269",
@@ -3704,32 +3582,154 @@
            },
            "elements": [],
            "widgetType": "text-editor"
+          },
+          {
+           "id": "2f5ae35",
+           "elType": "widget",
+           "settings": {
+            "editor": "<ul><li><strong>סביבה רב-חושית</strong>: שילוב של אורות, צלילים, ריחות ומרקמים שונים.</li><li><strong>עיצוב מרגיע</strong>: חדר מרופד, לעיתים קרובות לבן, המשרה תחושת ביטחון ונעימות.</li><li><strong>גירויים מותאמים</strong>: סיבים אופטיים, עמודי בועות, מקרנים, מוזיקה רגועה ואביזרי מגע.</li><li><strong>התאמה אישית</strong>: המטפל מתאים את עוצמת הגירויים למטופל, במטרה להביא להרפיה.</li></ul>",
+            "_css_classes": "nh-checklist nh-full",
+            "text_color": "#1F2421",
+            "link_color": "#4A2D84",
+            "link_hover_color": "#3A2269",
+            "__globals__": {
+             "text_color": "globals/colors?id=text",
+             "link_color": "globals/colors?id=primary",
+             "link_hover_color": "globals/colors?id=78b4a18",
+             "typography_typography": "globals/typography?id=text"
+            }
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "91501b1",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>חדר סנוזלן הוא חדר שיש בו דברים לראות, לשמוע, להריח ולגעת.</p><p>משתמשים בחדר כדי להירגע. משתמשים בו גם לטיפול.</p><p>חדר כזה מתאים בדרך כלל לאנשים עם מוגבלות או עם אוטיזם.</p><p>בחדר כזה יש:</p><ul><li>חוטים שמאירים.</li><li>עמודים עם בועות.</li><li>מקרנים.</li><li>מוזיקה רגועה.</li><li>דברים לגעת בהם.</li></ul><p>החדר מרופד, והרבה פעמים הוא לבן. בחדר מרגישים בטוחים, ונעים להיות בו.</p><p>המטפל או המטפלת מתאימים את החדר לכל אדם. למשל, הם קובעים כמה חזקים יהיו האורות והצלילים. המטרה היא לעזור לאדם להירגע.</p>",
+            "_css_classes": "nh-plain",
+            "text_color": "#1F2421",
+            "link_color": "#4A2D84",
+            "link_hover_color": "#3A2269",
+            "__globals__": {
+             "text_color": "globals/colors?id=text",
+             "link_color": "globals/colors?id=primary",
+             "link_hover_color": "globals/colors?id=78b4a18",
+             "typography_typography": "globals/typography?id=text"
+            },
+            "_title": "שפה פשוטה — טיוטה"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "7fc77d7",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>חדר הסנוזלן הוקם בסיוע ובאדיבות המוסד לביטוח לאומי</p>",
+            "_css_classes": "nh-credit nh-full",
+            "text_color": "#4F5550",
+            "link_color": "#4A2D84",
+            "link_hover_color": "#3A2269",
+            "__globals__": {
+             "text_color": "globals/colors?id=161ef55",
+             "link_color": "globals/colors?id=primary",
+             "link_hover_color": "globals/colors?id=78b4a18",
+             "typography_typography": "globals/typography?id=504434a"
+            }
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "4edd22a",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>ביטוח לאומי עזר להקים את החדר.</p>",
+            "_css_classes": "nh-credit nh-plain",
+            "text_color": "#4F5550",
+            "link_color": "#4A2D84",
+            "link_hover_color": "#3A2269",
+            "__globals__": {
+             "text_color": "globals/colors?id=161ef55",
+             "link_color": "globals/colors?id=primary",
+             "link_hover_color": "globals/colors?id=78b4a18",
+             "typography_typography": "globals/typography?id=504434a"
+            },
+            "_title": "שפה פשוטה — טיוטה"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "7c4c19a",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "container_type": "flex",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "0",
+           "row": "0",
+           "isLinked": true,
+           "unit": "px"
+          },
+          "flex_wrap": "nowrap",
+          "flex_wrap_tablet": "nowrap",
+          "flex_wrap_mobile": "nowrap",
+          "flex_align_items": "center",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "סרטון"
+         },
+         "elements": [
+          {
+           "id": "90a4dc0",
+           "elType": "widget",
+           "settings": {
+            "video_type": "youtube",
+            "youtube_url": "https://www.youtube.com/watch?v=Tkbqa08a5Ro",
+            "lazy_load": "yes",
+            "yt_privacy": "yes",
+            "rel": "",
+            "show_image_overlay": "yes",
+            "image_overlay": {
+             "url": "",
+             "id": "@media:video-Tkbqa08a5Ro",
+             "size": "",
+             "alt": "",
+             "source": "library"
+            },
+            "image_overlay_size": "full",
+            "show_play_icon": "yes",
+            "lightbox": "",
+            "aspect_ratio": "916",
+            "_element_width": "initial",
+            "_element_custom_width": {
+             "unit": "px",
+             "size": 270,
+             "sizes": []
+            },
+            "_flex_align_self": "center",
+            "_css_classes": "nh-phone-frame"
+           },
+           "elements": [],
+           "widgetType": "video"
           }
          ],
          "isInner": true
         }
        ],
-       "widgetType": "nested-accordion"
-      },
-      {
-       "id": "f48fa3c",
-       "elType": "widget",
-       "settings": {
-        "editor": "<p>יש אנשים שחושבים שמעון לאנשים עם מוגבלות הוא מקום לא כל כך נעים.</p><p>נווה האירוס הוא מעון לאנשים עם מוגבלות.</p><p>המעון הוא בית. הוא יכול להיות בית לכל החיים. הוא בית לדיירים ולדיירות, וגם למשפחות שלהם.</p><p>אנשי הצוות במעון עברו הכשרות מקצועיות, כדי להתאים לכל דייר ודיירת תכנית טיפול אישית.</p><p>אנחנו עוזרים לדיירים ולדיירות להשתפר בדברים של יום יום. המטרה היא שיהיו חלק מהחברה.</p><p>בעזרת הצוות, יש דיירים ודיירות שיכולים לעבוד. יש גם דיירים ודיירות שיכולים לגור באופן עצמאי, עם דיירים אחרים. איש צוות מלווה אותם.</p><p>אנחנו עושים כמה שאפשר כדי שכל דייר ודיירת יקבלו טיפול צמוד שמתאים להם. הצוות שם לב גם לדברים הכי קטנים.</p><p>חשוב לנו שהמשפחות יהיו חלק מהחיים של הדיירים והדיירות. חשוב לנו שהמשפחות יוכלו לבוא, לבקר ולהסתובב במעון.</p><p>ההנהלה, הצוות והמשפחות עובדים יחד. הם מדברים בפתיחות על החיים במעון ועל העתיד שלו.</p><p>המשפחות תומכות בדיירים ובדיירות. כך הדיירים והדיירות מרגישים בטוחים יותר, ויכולים להתקדם.</p><p>הצוות זמין גם למשפחות. חשוב לנו להיות בקשר קבוע עם המשפחות. הקשר עוזר להמשיך בטיפול ולהתקדם, צעד אחרי צעד.</p><p>לעבוד עם אנשים עם מוגבלות זו זכות גדולה. לא כל אחד בוחר בעבודה הזאת. לכן בחרנו את אנשי הצוות בתשומת לב. חיפשנו אנשים עם כישורים מתאימים, לב רחב והרבה סבלנות.</p><p>נווה האירוס הוא מקום מיוחד. נשמח שתבואו להכיר אותנו. נשמח לתת לכם מידע.</p>",
-        "_css_classes": "nh-plain",
-        "text_color": "#1F2421",
-        "link_color": "#4A2D84",
-        "link_hover_color": "#3A2269",
-        "__globals__": {
-         "text_color": "globals/colors?id=text",
-         "link_color": "globals/colors?id=primary",
-         "link_hover_color": "globals/colors?id=78b4a18",
-         "typography_typography": "globals/typography?id=text"
-        },
-        "_title": "שפה פשוטה — טיוטה"
-       },
-       "elements": [],
-       "widgetType": "text-editor"
+       "isInner": true
       }
      ],
      "isInner": true
@@ -4050,7 +4050,7 @@
             "field_type": "html",
             "width": "100",
             "field_label": "טקסט: פרטיות",
-            "field_html": "<p class=\"nh-form__privacy\" id=\"nh-form-privacy\"><span class=\"nh-full\">מסירת הפרטים אינה חובה לפי חוק, אך בלעדיהם לא נוכל לחזור אליכם. הפרטים ישמשו רק לתיאום הביקור ולמענה לבקשה, יישמרו במאגר המידע של נוה האירוס בע״מ ולא יועברו לגורם אחר. אפשר לבקש לעיין במידע ולתקן אותו: <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.</span><span class=\"nh-plain\">לא חייבים לתת לנו את הפרטים.<br>בלי הפרטים לא נוכל לחזור אליכם.<br>הפרטים נשמרים אצלנו, בנוה האירוס, רק כדי לקבוע ביקור.<br>לא נותנים אותם לאף אחד אחר.<br>אפשר לבקש לראות אותם או לתקן אותם, בטלפון <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.</span></p>"
+            "field_html": "<p class=\"nh-form__privacy\" id=\"nh-form-privacy\"><span class=\"nh-full\">מסירת הפרטים אינה חובה לפי חוק, אך בלעדיהם לא נוכל לחזור אליכם. הפרטים ישמשו רק לתיאום הביקור ולמענה לבקשה, יישמרו במאגר המידע של נווה האירוס בע״מ ולא יועברו לגורם אחר. אפשר לבקש לעיין במידע ולתקן אותו: <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.</span><span class=\"nh-plain\">לא חייבים לתת לנו את הפרטים.<br>בלי הפרטים לא נוכל לחזור אליכם.<br>הפרטים נשמרים אצלנו, בנווה האירוס, רק כדי לקבוע ביקור.<br>לא נותנים אותם לאף אחד אחר.<br>אפשר לבקש לראות אותם או לתקן אותם, בטלפון <a href=\"tel:089403047\"><span class=\"nh-ltr\">08-9403047</span></a>.</span></p>"
            }
           ],
           "input_size": "md",
